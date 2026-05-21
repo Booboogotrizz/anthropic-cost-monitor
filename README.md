@@ -29,7 +29,7 @@ there.
 ## Setup
 
 ```powershell
-git clone https://github.com/Booboogotrizz/anthropic-cost-monitor
+git clone https://github.com/rngauf/anthropic-cost-monitor
 cd anthropic-cost-monitor
 
 # Install deps
